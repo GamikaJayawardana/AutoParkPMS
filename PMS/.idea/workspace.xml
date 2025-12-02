@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f6743a80-a55b-41c2-8914-7edab762847f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PaymentDetails.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employer.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/removeVehicle.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employerInfo.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employerUsernamePassword.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/Auto_Park.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/CheckParkingSpaces.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/MainWindowController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/ManagerWindow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/ParkingAttendantWindow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/WindowManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/addVehicleM.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/addVehiclePA.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/contact.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/employer.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/existingEmployer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/login.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/loginAsAManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/loginAsAParkingAttendant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/newEmployer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/overView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/parkingStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/parkingStatusM.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/previousDetailsM.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/printBill_.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/removeVehicleM.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/removeVehiclePA.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/pms/white.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/MANIFEST.MF" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/CheckParkingSpaces.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/MainWindowController.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/ParkingAttendantWindow.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/PaymentDetails.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/addVehicle.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/addVehicleM.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/addVehiclePA.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/cantact.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/connect.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/contact.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/customer support.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/employer.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/existingEmployer.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/existing_vehicles.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/feedback.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/headquartes.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/icons8-add-64.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/icons8-graph-50.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/icons8-log-out-50.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/icons8-parcking-ticket-30.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/icons8-remove-64.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/icons8-show-property-50.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/inquary.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/login.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/loginAsAManager.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/loginAsAParkingAttendant.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/loging.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/managerWindow.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/newEmployer.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/overView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/overview.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/parkingStatus.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/parkingStatusM.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/previousDetailsM.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/printBill.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/removeVehicleM.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/removeVehiclePA.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/removed_Vehicles" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/removed_Vehicles.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/tech suport.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/temp.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/tempVehicleInfo.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/temp_vehicle_info.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/org/example/pms/white.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/cantact.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/connect.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/customer support.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/feedback.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/headquartes.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/inquary.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/loging.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/overview.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/icons/tech suport.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/photos/white.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vehicle_info.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="2d1mJsfIrcXF1VBNMpBBh6Z7Cer" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="jdk-21.0.1-openjdk-21.0.1-f644763e9732-f98dd351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f6743a80-a55b-41c2-8914-7edab762847f" name="Changes" comment="" />
+      <created>1709183893553</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1709183893553</updated>
+    </task>
+    <servers />
+  </component>
+</project>
